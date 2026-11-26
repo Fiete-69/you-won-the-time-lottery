@@ -2839,6 +2839,93 @@ const CHAPTERS = [
       isPodcast: true
     }
     ],
+    nextChapterId: "geld"
+  },
+
+  /* ── KAPITEL 20: Geld ──────────────────────── */
+  {
+    id: "geld",
+    status: "published",
+    order: 20,
+    title: "Der Stein, den niemand sah",
+    subtitle: "Über Muscheln als Zahlungsmittel, einen Geldautomaten mit radioaktiven Schecks und die Frage, warum ein kurzes Piep an der Kasse ein kleines Wunder ist.",
+    topic: "Alltag",
+    cardImage: "images/chapters/20 - Geld.jpg",
+    heroImage: "images/hero/20 - Geld.jpg",
+    accentColor: null,
+    publishDate: "2026-11-26",
+    body: [
+    {
+      type: "audio",
+      src: "audio/20 - Geld Text.mp3",
+      image: "images/chapters/20 - Geld.jpg",
+      label: "Kapitel 20 anhören"
+    },
+    { type: "intro", text: "Irgendwo vor der Insel Yap im westlichen Pazifik liegt ein Vermögen auf dem Meeresgrund. Ein riesiger Steinring, gehauen aus Kalkstein, das traditionelle Geld der Insel. Vor Generationen sollte er auf einem Floß von Palau herübergebracht werden, Hunderte Kilometer über das offene Meer. Dann kam ein Sturm, die Männer mussten die Ladung loslassen, um ihr eigenes Leben zu retten, und der Stein versank." },
+    { type: "paragraph", text: "Jetzt kommt der Teil, der Ökonomen seit über hundert Jahren begeistert. Die Familie, der dieser Stein gehörte, galt auf der Insel trotzdem als reich. Niemand hatte ihn je wieder gesehen, auch die Familie selbst nicht. Aber alle wussten, dass es ihn gab, und alle erkannten an, dass er ihr gehörte. Man konnte mit ihm bezahlen, ohne ihn jemals zu bewegen. So hat es der amerikanische Ethnologe William Henry Furness aufgeschrieben, der Yap 1903 besuchte." },
+    { type: "paragraph", text: "Klingt verrückt? Dann halt mal dein Handy an das kleine Kästchen beim Bäcker. Piep. Du gehst mit zwei Brötchen raus, und nichts hat sichtbar den Besitzer gewechselt. Keine Münze, kein Schein. Irgendwo in einem Rechenzentrum ändert sich eine Zahl, und alle Beteiligten glauben fest daran. Die Leute auf Yap hätten das sofort verstanden. Dein Kontostand ist dein Stein auf dem Meeresgrund." },
+    { type: "heading", text: "Muscheln, Metall und Maulbeerbaumrinde" },
+    { type: "paragraph", text: "Wie Menschen vor dem Geld Handel getrieben haben, darüber streiten Forschende bis heute. Das Bild vom Bauern, der mühsam jemanden sucht, der ihm für seine Kuh genau jetzt ein Paar Schuhe gibt, ist vermutlich zu simpel. Vieles lief wohl über Vertrauen, Gefälligkeiten und Anschreiben unter Nachbarn. Aber je größer die Welt wurde, desto mehr brauchte man etwas, das alle akzeptieren: Getreide, Vieh, Salz. Und über erstaunlich große Teile der Erde hinweg waren es kleine, glänzende Schneckenhäuser, die Kaurimuscheln. Leicht, haltbar, schwer zu fälschen." },
+    {
+      type: "pullquote",
+      text: "**Fun Fact:** Wie wichtig die Kaurimuschel in China war, sieht man bis heute an der Schrift. Das alte Zeichen für Muschel, 貝, ist ursprünglich eine stilisierte Kauri, und es steckt als Bestandteil in erstaunlich vielen Zeichen rund ums Geld: in „kaufen” (買), in „Reichtum” (財), in „Ware” (貨). Wer in China über Geld schreibt, malt seit Jahrtausenden kleine Muscheln.",
+      attribution: "You won the Time Lottery"
+    },
+    { type: "paragraph", text: "Dann kam das Metall. Im Westen der heutigen Türkei, im Königreich Lydien, prägte man im späten 7. Jahrhundert vor Christus die ersten Münzen, aus Elektron, einer natürlichen Mischung aus Gold und Silber. Die ältesten fand man im Fundament des Artemistempels von Ephesos. Zum ersten Mal garantierte ein Stempel, was in einem Stück Metall steckte. Man musste es nicht mehr jedes Mal wiegen, man musste nur dem Stempel glauben." },
+    { type: "paragraph", text: "Und dann wurde es richtig kühn. Im 11. Jahrhundert gab die chinesische Regierung in Sichuan das erste staatliche Papiergeld der Welt heraus. Als Marco Polo gut zweihundert Jahre später am Hof von Kublai Khan ankam, war er so verblüfft, dass er dem Thema ein eigenes Kapitel widmete. Der Khan lasse aus der Rinde von Maulbeerbäumen eine Art Papier herstellen, drücke sein Siegel darauf, und im ganzen Reich bezahle man damit. Papier, das Gold wert ist. Für einen Kaufmann aus Venedig klang das nach Zauberei." },
+    {
+      type: "pullquote",
+      text: "**Fun Fact:** In Europa druckte erst 1661 eine Bank in Stockholm Banknoten, die Stockholms Banco von Johan Palmstruch. Leider druckte Palmstruch mehr Scheine, als Werte in seinen Tresoren lagen. Die Bank ging unter, und der Erfinder der europäischen Banknote wurde 1668 zum Tode verurteilt. Er wurde begnadigt. Aus den Trümmern seiner Bank entstand die schwedische Reichsbank, heute die älteste noch existierende Zentralbank der Welt.",
+      attribution: "You won the Time Lottery"
+    },
+    { type: "heading", text: "Reisen ohne Goldsack" },
+    { type: "paragraph", text: "Wie gefährlich Geld früher war, zeigt ein Blick ins Mittelalter. Wer nach Jerusalem pilgern wollte, musste sein Reisegeld monatelang am Körper tragen, durch Wälder, über Pässe, an Räubern vorbei. Der Templerorden hatte dafür eine geniale Lösung. Man zahlte sein Geld in einer Niederlassung in Paris oder London ein und bekam dafür ein Schreiben. Mit diesem Schreiben holte man sich den Betrag in Jerusalem wieder ab, gegen eine kleine Gebühr. Eine Art Überweisung, fast tausend Jahre alt. Heute steckst du in Jerusalem deine Karte in einen Automaten oder hältst dein Handy an die Kasse. Innerhalb des Euroraums darf eine Kartenzahlung im Ausland per Gesetz nicht mehr kosten als zu Hause. Und das Risiko, auf dem Weg dorthin ausgeraubt zu werden, ist auf die Größe einer vergessenen PIN geschrumpft." },
+    { type: "paragraph", text: "Unser eigenes Wort für die mächtigste Währung der Welt kommt übrigens aus einem kleinen Tal. Ab 1520 prägten die Grafen Schlick im böhmischen Sankt Joachimsthal im Erzgebirge große Silbermünzen, die Joachimsthaler. Das war den Leuten zu lang, also sagten sie bald nur noch Taler. Aus dem Taler wurde im Niederländischen der Daalder und im Englischen schließlich der Dollar. Wer heute in New York einen Kaffee bezahlt, spricht, ohne es zu ahnen, von einem Tal im Erzgebirge." },
+    { type: "heading", text: "Der Mann in der Badewanne" },
+    { type: "paragraph", text: "Ein Samstag Mitte der Sechziger. John Shepherd-Barron, Manager bei einer Firma, die Banknoten druckte, kam zu spät zu seiner Bank. Die Filiale hatte schon zu, und er stand ohne Bargeld da. Später in der Badewanne kam ihm eine Idee: Es gab doch Automaten für Schokoriegel. Warum nicht einen für Geld? Der BBC sagte er später: „Mir ging durch den Kopf, dass es doch einen Weg geben muss, an mein eigenes Geld zu kommen, überall auf der Welt oder in Großbritannien.”" },
+    { type: "paragraph", text: "Die Bank Barclays war begeistert. Am 27. Juni 1967 ging in Enfield im Norden Londons der erste Geldautomat der Welt in Betrieb. Die erste Auszahlung holte sich ein Schauspieler aus einer bekannten Fernsehserie, Reg Varney. Mehr als zehn Pfund auf einmal gab die Maschine nicht her. Und weil es noch keine Plastikkarten gab, steckte man spezielle Schecks hinein, die mit Kohlenstoff 14 präpariert waren, einem schwach radioaktiven Stoff, an dem die Maschine sie erkannte. (Der Geldautomat hat also als leicht strahlendes Experiment angefangen. Heute ist er eher langweilig. Zum Glück.)" },
+    { type: "paragraph", text: "Und die Geheimzahl? Shepherd-Barron wollte ursprünglich sechs Ziffern. Seine Frau Caroline war dagegen. Der BBC erzählte er: „Am Küchentisch sagte sie, sie könne sich nur vier Ziffern merken. Wegen ihr wurden vier Ziffern zum Weltstandard.” Jedes Mal, wenn du vor einem Automaten deine PIN eintippst, benutzt du also das Gedächtnis einer Frau aus England als Maßstab." },
+    { type: "heading", text: "Die Karte aus Pappe" },
+    { type: "paragraph", text: "Richtig bargeldlos wurde es wenig später in Amerika. 1950 gründeten Frank McNamara und Ralph Schneider in New York den Diners Club. Ihre Karte war ein Stück Pappe, mit dem man in einer Reihe von Restaurants essen und am Monatsende bezahlen konnte. Die Firma erzählt bis heute, McNamara habe bei einem Geschäftsessen sein Portemonnaie vergessen und sei deshalb auf die Idee gekommen. Ihr erster Pressesprecher Matty Simmons gab später zu, dass die Geschichte ausgedacht war, weil sie besser klang. Die Karte aber war echt, und sie war der Anfang von allem, was heute in deinem Portemonnaie steckt." },
+    { type: "paragraph", text: "Wie selbstverständlich das inzwischen ist, zeigt eine einzige Karte. Mit der girocard wurde 2024 in Deutschland 7,9 Milliarden Mal bezahlt, mehr als 20 Millionen Mal am Tag. 87 Prozent davon kontaktlos. Über eine Million Terminals warten im ganzen Land darauf, dass jemand kurz etwas davorhält. Jedes Piep ist eine winzige Abfrage quer durch ein Netz aus Banken, Rechenzentren und Leitungen, erledigt, bevor du deine Brötchentüte in der Hand hast." },
+    { type: "heading", text: "Vertrauen, das in eine Hosentasche passt" },
+    { type: "paragraph", text: "Und was heißt das für deinen Alltag? Eine ganze Menge. Geld ist eine der großartigsten Abkürzungen, die Menschen je erfunden haben. Du musst nicht wissen, ob der Bäcker Haarschnitte braucht. Du bekommst dein Gehalt aufs Konto, ohne dass jemand einen Sack Münzen durch die Stadt trägt. Du teilst nach dem Pizzaabend die Rechnung per App, und das Geld ist in Sekunden bei deiner Freundin. Mit einer Echtzeitüberweisung erreicht Geld innerhalb von zehn Sekunden ein Konto in einem anderen Euroland. Die Templer hätten dafür Monate gebraucht und eine bewaffnete Eskorte." },
+    { type: "paragraph", text: "Wie viel Freiheit in so einem Piep steckt, zeigt ein Land, das den Sprung mit Riesenschritten gemacht hat. In Kenia startete 2007 M-Pesa, ein System, mit dem man Geld per Handy-Nachricht verschicken kann, auch ohne Bankkonto. Forschende des MIT und der Georgetown University fanden heraus, dass der Dienst rund 194.000 kenianische Haushalte aus der Armut geholt hat, etwa zwei Prozent aller Haushalte im Land. Besonders profitierten Frauen. Rund 185.000 von ihnen wechselten von der Landwirtschaft in eigene Geschäfte. Ein paar Tasten auf einem einfachen Handy, und plötzlich kann eine Frau Geld sparen, empfangen und verschicken, das vorher vielleicht in einer Blechdose unter dem Bett lag." },
+    {
+      type: "pullquote",
+      text: "**Fun Fact:** Auf den Euroscheinen sind Brücken abgebildet, die es gar nicht gab. Man hatte sich bewusst für erfundene Bauwerke entschieden, damit sich kein Land benachteiligt fühlt. Die niederländische Kleinstadt Spijkenisse bei Rotterdam hat sie dann einfach gebaut. Zwischen 2011 und 2013 entstanden dort alle sieben Brücken der Euroscheine in echt, vom Fünfer bis zum Fünfhunderter. Über die Fantasiebrücken kann man jetzt ganz real spazieren gehen.",
+      attribution: "You won the Time Lottery"
+    },
+    { type: "heading", text: "Ein Tag ohne Geld" },
+    { type: "paragraph", text: "Stell dir vor, es gibt ab morgen kein Geld mehr. Keine Münzen, keine Scheine, keine Karten, keine Konten. Du bist Friseurin und hättest gern ein Brot. Der Bäcker braucht aber gerade keinen Haarschnitt, er braucht Eier. Also schneidest du erst der Nachbarin mit den Hühnern die Haare, bekommst zwölf Eier, trägst sie vorsichtig zum Bäcker und hoffst, dass er heute Lust auf Eier hat. Dein Gehalt am Monatsende, drei Säcke Kartoffeln und ein Ferkel. Für den Urlaub sparst du, indem du im Keller Kartoffeln stapelst, die leider im Frühjahr zu keimen anfangen. Und die Miete? Die Vermieterin wünscht sich Brennholz. Viel Brennholz." },
+    { type: "heading", text: "Ein Versprechen zwischen Fremden" },
+    { type: "paragraph", text: "Der Berliner Philosoph Georg Simmel hat 1900 ein dickes Werk über die „Philosophie des Geldes” geschrieben, und darin steht ein Satz, der den Stein von Yap ziemlich genau trifft: „Wie ohne den Glauben der Menschen aneinander überhaupt die Gesellschaft auseinanderfallen würde, […] so würde ohne ihn der Geldverkehr zusammenbrechen.”" },
+    { type: "paragraph", text: "Das ist das eigentlich Erstaunliche am Geld. Es ist kein Ding. Es ist ein Versprechen. Wenn du beim Bäcker bezahlst, vertrauen in diesem Moment Menschen einander, die sich nie begegnet sind, du der Bank, die Bank dem Netz, der Bäcker darauf, dass das Piep morgen noch etwas wert ist. Milliarden Mal am Tag funktioniert dieses Versprechen zwischen Fremden. Vielleicht ist Geld deshalb gar nicht in erster Linie eine Erfindung der Wirtschaft. Sondern eine Erfindung des Vertrauens." },
+    { type: "heading", text: "Der Schein im Gegenlicht" },
+    { type: "paragraph", text: "Nimm heute einmal einen Geldschein aus dem Portemonnaie und schau ihn dir an, als hättest du noch nie einen gesehen. Fühl das Papier. Es ist gar kein Holzpapier, sondern reine Baumwolle, deshalb knistert es so. Fahr mit dem Daumen über die Schrift, sie ist leicht erhaben. Halt ihn gegen das Licht und such das Wasserzeichen. Und dann überleg kurz, warum dieses Stück Baumwolle etwas wert ist. Nicht, weil es selbst wertvoll wäre. Sondern weil rund 350 Millionen Menschen im Euroraum sich jeden Tag stillschweigend darauf einigen, dass es so ist." },
+    { type: "heading", text: "Bevor du das nächste Mal Piep machst" },
+    { type: "closing", text: "Zwischen dem Stein auf dem Meeresgrund von Yap und dem Handy in deiner Hand liegen Kaurimuscheln, gestempeltes Metall aus Lydien, Papier aus Maulbeerbaumrinde, Pilger mit einem Brief statt eines Goldsacks, ein Tal im Erzgebirge, ein Mann in der Badewanne und eine Frau, die sich nur vier Ziffern merken wollte. Am Ende dieser Kette stehst du beim Bäcker, hältst dein Telefon kurz an ein Kästchen, und die Welt glaubt dir. Einfach so. Das ist nicht selbstverständlich. Das ist eines der größten Vertrauensnetze, die Menschen je geknüpft haben, und es passt in deine Hosentasche und macht unser Leben so viel leichter und bequemer." },
+    { type: "heading", text: "Sechs Fragen zum Nachdenken" },
+    {
+      type: "list",
+      ordered: true,
+      items: [
+        "Was war das Erste, das du dir als Kind von deinem eigenen Geld gekauft hast, und wie hat sich das angefühlt?",
+        "Wofür gibst du Geld aus, das dir jedes Mal ehrlich Freude macht?",
+        "Wenn Geld gespeicherte Arbeitszeit ist, wofür tauschst du deine Zeit am liebsten ein?",
+        "Worauf sparst du gerade, und denkst du, dass es dein Leben nachhaltig bereichern könnte?",
+        "Wem könntest du diese Woche mit einem kleinen Betrag, einem Kaffee oder einem Geschenk, eine Freude machen?",
+        "Welcher „Stein auf dem Meeresgrund” ist in deinem Leben wertvoll, obwohl man ihn nicht sehen kann?"
+      ]
+    },
+    {
+      type: "audio",
+      src: "audio/20 - Geld - Podcast Gespräch.mp3",
+      image: "images/chapters/20 - Geld.jpg",
+      label: "Das Gespräch zum Kapitel",
+      isPodcast: true
+    }
+    ],
     nextChapterId: null
   },
 
